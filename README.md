@@ -105,6 +105,21 @@ Try OmniVoice without coding:
 
 For full usage, see the [Python API](#python-api) and [Command-Line Tools](#command-line-tools) sections below.
 
+### Give your team a phone-friendly link
+
+Want non-technical teammates to try a model from their phone, with nothing to
+install?
+
+- **Free, no account needed for your team**: open
+  [docs/Lahgtna_OmniVoice_Colab.ipynb](docs/Lahgtna_OmniVoice_Colab.ipynb) in
+  Google Colab, click **Runtime → Run all**, and share the public
+  `.gradio.live` link it prints — your team opens it in any phone browser.
+  The link stays live only while that Colab tab is open.
+- **Persistent link, needs a free Hugging Face account per teammate**: deploy
+  the [spaces/lahgtna-omnivoice-v2](spaces/lahgtna-omnivoice-v2) folder as a
+  Hugging Face Space — see that folder's README for the (no-code) deploy
+  steps and GPU quota notes.
+
 ---
 
 ## Python API
