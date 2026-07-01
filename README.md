@@ -105,6 +105,15 @@ Try OmniVoice without coding:
 
 For full usage, see the [Python API](#python-api) and [Command-Line Tools](#command-line-tools) sections below.
 
+### Give your team a phone-friendly link
+
+Want non-technical teammates to try a model from their phone, with nothing to
+install? Deploy it as a Hugging Face Space — it opens like a regular website
+in any mobile browser. A ready-to-deploy Space for the
+[oddadmix/lahgtna-omnivoice-v2](https://huggingface.co/oddadmix/lahgtna-omnivoice-v2)
+checkpoint is provided in [spaces/lahgtna-omnivoice-v2](spaces/lahgtna-omnivoice-v2)
+— see that folder's README for the (no-code) deploy steps.
+
 ---
 
 ## Python API
