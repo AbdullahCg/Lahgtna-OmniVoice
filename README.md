@@ -108,11 +108,17 @@ For full usage, see the [Python API](#python-api) and [Command-Line Tools](#comm
 ### Give your team a phone-friendly link
 
 Want non-technical teammates to try a model from their phone, with nothing to
-install? Deploy it as a Hugging Face Space — it opens like a regular website
-in any mobile browser. A ready-to-deploy Space for the
-[oddadmix/lahgtna-omnivoice-v2](https://huggingface.co/oddadmix/lahgtna-omnivoice-v2)
-checkpoint is provided in [spaces/lahgtna-omnivoice-v2](spaces/lahgtna-omnivoice-v2)
-— see that folder's README for the (no-code) deploy steps.
+install?
+
+- **Free, no account needed for your team**: open
+  [docs/Lahgtna_OmniVoice_Colab.ipynb](docs/Lahgtna_OmniVoice_Colab.ipynb) in
+  Google Colab, click **Runtime → Run all**, and share the public
+  `.gradio.live` link it prints — your team opens it in any phone browser.
+  The link stays live only while that Colab tab is open.
+- **Persistent link, needs a free Hugging Face account per teammate**: deploy
+  the [spaces/lahgtna-omnivoice-v2](spaces/lahgtna-omnivoice-v2) folder as a
+  Hugging Face Space — see that folder's README for the (no-code) deploy
+  steps and GPU quota notes.
 
 ---
 

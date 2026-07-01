@@ -26,3 +26,16 @@ no app install needed.
    contents via git to the new Space repo).
 4. Wait for the Space to build, then share the Space URL with your team — it
    works from any phone's browser, just like a normal website.
+
+## GPU quota (free ZeroGPU tier)
+
+ZeroGPU's free tier gives roughly 3.5 minutes of GPU time per day, **per
+signed-in Hugging Face account** (not shared across the whole Space).
+Anonymous/logged-out visitors share a much smaller pool (~2 minutes total).
+For a team to get usable daily quota for free, every teammate should create
+a free HF account and stay logged in while using the Space — quota then
+scales with team size. If you outgrow this, either upgrade to HF Pro (8x
+quota) or switch to persistent paid GPU hardware, which has no daily cap.
+
+For a fully free alternative with no per-account quota at all, see
+[docs/Lahgtna_OmniVoice_Colab.ipynb](../../docs/Lahgtna_OmniVoice_Colab.ipynb).
